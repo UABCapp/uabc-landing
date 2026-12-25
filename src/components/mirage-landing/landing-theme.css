@@ -1,0 +1,18 @@
+/* Keep the original scroll-driven themes; only adapt the mascot's proportions. */
+.phantom-brand { gap: 2px; }
+.phantom-brand .phantom-mark { width: 40px; height: 40px; color: inherit; }
+.phantom-tools-line .phantom-mark,
+.phantom-security-line .phantom-mark,
+.phantom-final-line .phantom-mark { width: 1.12em; height: 1.12em; }
+.phantom-hero-copy > a, .phantom-final-copy > a { font-size: 26px; font-weight: 800; gap: 14px; }
+.phantom-final-copy > a { min-width: 320px; height: 80px; padding-inline: 36px; font-size: 28px; }
+.phantom-final-uabc-mark { display: inline-block; width: 56px; height: 30px; overflow: hidden; vertical-align: -8px; }
+.phantom-final-uabc-mark img { display: block; width: 84px; height: auto; max-width: none; }
+.phantom-hero-copy > a svg, .phantom-final-copy > a svg { width: 28px; height: 28px; stroke-width: 2.5; transition: transform .22s ease; }
+.phantom-hero-copy > a:hover svg, .phantom-final-copy > a:hover svg { transform: translate(3px, -3px); }
+@media (max-width: 700px) {
+  .phantom-brand .phantom-mark { width: 36px; height: 36px; }
+  .phantom-hero-copy > a, .phantom-final-copy > a { font-size: 23px; }
+  .phantom-final-copy > a { min-width: 252px; height: 64px; }
+}
+@media (prefers-reduced-motion: reduce) { .phantom-hero-copy > a svg, .phantom-final-copy > a svg { transition: none; } }

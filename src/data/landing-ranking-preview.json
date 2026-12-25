@@ -1,0 +1,29 @@
+{
+  "Tijuana": [
+    { "id": "130221", "name": "Hector Jimmy Cortes Zaragoza", "rating_10": 9.74, "rating_count": 19 },
+    { "id": "94734", "name": "Ivan Moreno", "rating_10": 9.7, "rating_count": 10 },
+    { "id": "33883", "name": "José Luis Hernandez Sarmiento", "rating_10": 10, "rating_count": 6 },
+    { "id": "58914", "name": "René Javier Muñoz", "rating_10": 9.8, "rating_count": 5 },
+    { "id": "154654", "name": "Barbara Calleja Leal", "rating_10": 9.8, "rating_count": 5 },
+    { "id": "76666", "name": "Jose Antonio Serratos Garcia", "rating_10": 8.92, "rating_count": 12 },
+    { "id": "127157", "name": "Francisco Fierro Domínguez", "rating_10": 10, "rating_count": 4 }
+  ],
+  "Mexicali": [
+    { "id": "29230", "name": "Elvia Angelica Pasos Rios", "rating_10": 9.68, "rating_count": 38 },
+    { "id": "69474", "name": "Francisco Ballesteros Gallegos", "rating_10": 9.74, "rating_count": 31 },
+    { "id": "27720", "name": "Jaime Solorio Lizbeth", "rating_10": 9.56, "rating_count": 43 },
+    { "id": "38221", "name": "Ellen Claudia Meza Garcia", "rating_10": 9.83, "rating_count": 18 },
+    { "id": "101619", "name": "Mario Alberto Abasolo Melendrez", "rating_10": 10, "rating_count": 14 },
+    { "id": "51583", "name": "Francisco Peregrina Miramontes", "rating_10": 9.75, "rating_count": 20 },
+    { "id": "18766", "name": "Gloria Talamantes Perez", "rating_10": 9.47, "rating_count": 32 }
+  ],
+  "Ensenada": [
+    { "id": "84425", "name": "Myrna Velez", "rating_10": 10, "rating_count": 17 },
+    { "id": "49996", "name": "Edgar Arroyo Ortega", "rating_10": 9.47, "rating_count": 73 },
+    { "id": "94728", "name": "Itzel Sanchez", "rating_10": 9.72, "rating_count": 25 },
+    { "id": "65647", "name": "Alejandro Parra Meza", "rating_10": 10, "rating_count": 8 },
+    { "id": "21918", "name": "Alfonso Parra", "rating_10": 9.88, "rating_count": 8 },
+    { "id": "18727", "name": "Pedro Mata", "rating_10": 9.13, "rating_count": 15 },
+    { "id": "103154", "name": "Roberto Salazar", "rating_10": 9.83, "rating_count": 6 }
+  ]
+}
