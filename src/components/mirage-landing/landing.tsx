@@ -20,6 +20,7 @@ import { play } from "cuelume";
 import cardStyles from "./cards.module.css";
 import "./landing-theme.css";
 import { defaultAvatarFor } from "@/lib/default-avatar";
+import { LOGIN_HREF, REGISTER_HREF } from "@/lib/app-origin";
 import type { LandingRankingPreview } from "@/lib/ranking-catalog-types";
 
 const columns = [
@@ -299,7 +300,7 @@ export function MirageNav({ forceDark = false, onGreen = false, onLoginClick = (
         </nav>
 
         <div className="phantom-header-actions">
-          <Link className="phantom-discord-button" data-cuelume-hover="" data-cuelume-navigate="" href="/login?next=/dashboard" onClick={onLoginClick}>
+          <Link className="phantom-discord-button" data-cuelume-hover="" data-cuelume-navigate="" href={LOGIN_HREF} onClick={onLoginClick}>
             <LogIn aria-hidden="true" size={16} strokeWidth={1.8} />
             Log in
           </Link>
@@ -796,7 +797,7 @@ function FinalRevealSection({
           .
         </p>
         <h2>¡Empieza ahora!</h2>
-        <Link data-cuelume-hover="" data-cuelume-navigate="" href="/login?mode=register&next=/dashboard" onClick={onLoginClick}>
+        <Link data-cuelume-hover="" data-cuelume-navigate="" href={REGISTER_HREF} onClick={onLoginClick}>
           Regístrate
           <LuArrowUpRight aria-hidden="true" />
         </Link>
@@ -827,13 +828,20 @@ export default function Home({ rankingPreview }: { rankingPreview: LandingRankin
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     if (leavingForLogin) return;
-    const destination = event.currentTarget.getAttribute("href") ?? "/login?next=/dashboard";
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const destination = event.currentTarget.getAttribute("href") ?? LOGIN_HREF;
+    const go = () => {
+      if (/^https?:\/\//i.test(destination)) {
+        window.location.assign(destination);
+        return;
+      }
       router.push(destination);
+    };
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      go();
       return;
     }
     setLeavingForLogin(true);
-    loginTimerRef.current = setTimeout(() => router.push(destination), 380);
+    loginTimerRef.current = setTimeout(go, 380);
   }
 
   useEffect(() => {
